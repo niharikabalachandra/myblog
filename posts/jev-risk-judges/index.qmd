@@ -1,10 +1,10 @@
 ---
 title: "Tuning Jev as a Risk Judge: A Decision Model vs. Two Cost-Effective LLMs and When the Hybrid with Reasoning Makes Things Worse"
 author: "Niharika Balachandra"
-date: "2026-09-27"
+date: "2026-10-05"
 categories: [code, tools]
 image: "image.jpg"
-draft: true
+draft: false
 
 filters:
   - ../../footer-center-open.lua
