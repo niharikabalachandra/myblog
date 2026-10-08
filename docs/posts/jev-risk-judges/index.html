@@ -439,6 +439,12 @@ cookieconsent.run({
 </section>
 <section id="the-hybrid-where-it-actually-gets-worse" class="level1">
 <h1>The hybrid: where it actually gets worse</h1>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="hybrid-architecture-diagram.png" class="img-fluid figure-img"></p>
+<figcaption>Jev’s pass always runs first, then one of two escalation rules, tested separately, decides what “escalate” means. Rule A escalates every flagged case (p &lt; 0.5); Rule B escalates only uncertain cases (|p − 0.5| ≤ 0.15). Both rules skip straight to Jev’s own call when their condition isn’t met, and both route escalated cases through the same Sonnet 5 mechanism, including the same silent fallback to Jev’s call when Sonnet’s content filter returns nothing.</figcaption>
+</figure>
+</div>
 <p>Jev can’t explain a verdict. The natural fix is escalating flagged cases to a reasoning model for the explanation a human would want, and Part 1 found that rule mattered: escalating <em>everything</em> Jev flags was close to a wash for quality; escalating only the cases Jev itself was unsure about was a real win. Running the identical two rules here, against the same frozen Jev, routed to Sonnet 5:</p>
 <table class="table">
 <colgroup>
