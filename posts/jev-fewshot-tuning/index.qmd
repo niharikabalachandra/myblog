@@ -1,5 +1,5 @@
 ---
-title: "Tuning Jev, Part 3: Four Places to Put Few-Shot Examples, and Why the Best One Doesn't Generalize"
+title: "Tuning Jev, Part 3: Tuning Is Task-Specific, Four Places to Put Few-Shot Examples"
 author: "Niharika Balachandra"
 date: "2026-10-04"
 categories: [code, tools]
@@ -16,7 +16,7 @@ format:
     toc-location: left
 share:
   permalink: "https://niharikabalachandra.com/posts/jev-fewshot-tuning/"
-  description: "Four structurally different ways to give Jev few-shot examples, tested on both the quality and risk judges: three wash out identically, and the one that looked most promising helps on one task and significantly hurts on the other."
+  description: "Tuning Jev turns out to be task-specific: four structurally different ways to give it few-shot examples, tested on both the quality and risk judges, and the one that looked most promising helps on one task and significantly hurts on the other."
   twitter: true
   facebook: true
   reddit: true
