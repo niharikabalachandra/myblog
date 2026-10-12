@@ -1,10 +1,10 @@
 ---
 title: "Tuning Jev, Part 3: Tuning Is Task-Specific, Four Places to Put Few-Shot Examples"
 author: "Niharika Balachandra"
-date: "2026-10-04"
+date: "2026-10-11"
 categories: [code, tools]
 image: "image.jpg"
-draft: true
+draft: false
 
 filters:
   - ../../footer-center-open.lua

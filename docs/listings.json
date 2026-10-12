@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/jev-fewshot-tuning/index.html",
       "/posts/jev-risk-judges/index.html",
       "/posts/jev-quality-judges/index.html",
       "/posts/recall-for-claude-code/index.html",
