@@ -35,6 +35,19 @@ Niharika's personal blog, built with [Quarto](https://quarto.org/) (`project: ty
 - A pre-commit hook backstops both of the above regardless of `.gitignore` state (catches even `git add -f`): `scripts/git-hooks/pre-commit`. It's **not** tracked by git itself (`.git/hooks/` never is), so after a fresh clone run `bash scripts/git-hooks/install.sh` once to reinstall it. If a commit is ever blocked and you're certain it's safe, don't reach for `--no-verify` — fix the blocklist in `scripts/git-hooks/pre-commit` instead so the exception is deliberate and visible in history.
 - This repo is public. Verify with `git log --all --diff-filter=A --name-only | grep -E '<pattern>'` before assuming something was never committed, don't just trust the current `.gitignore`.
 
+## Employer policy (pre-publish check)
+
+Niharika works at SoFi, whose outside-activity and social media policies apply to this blog. The blog must stay a free, personal, non-monetized site written on her own time. Before a post or site change is published (`draft: false`, or a commit touching `docs/`), check it against the list below. If anything matches, stop and tell her, so she can decide whether to get approval first. Don't silently edit around it.
+
+- **Mentions SoFi or describes work there**, including what her team builds, or SoFi strategy, architecture, metrics or roadmap → manager + PR approval. Her job title alone is fine.
+- **Non-public data**: SoFi code, internal docs, customer or member data, employee PII, business metrics, or anything learned only through work → don't publish.
+- **Reviews or benchmarks a vendor, or overlaps her day job** (GenAI platforms, consumer AI agents, LLM evaluation) → flag a possible apparent conflict, especially if SoFi might use that vendor. Public models and public datasets only.
+- **Any monetization**: donation or tip links, ads, affiliate links, sponsorships, paid content, or free credits or products from a vendor being reviewed → manager + Legal/Compliance, with a written outside-activity request. Buy Me a Coffee links were removed in Dec 2026 for this reason; don't reintroduce anything similar.
+- **SoFi branding**, or third-party logos and trademarks used beyond simple credited reference → Legal/Compliance.
+- **Speaking for SoFi**: keep the footer disclaimer ("Views are my own and do not represent my employer") in `_quarto.yml` `page-footer`, and never phrase a post as a SoFi position.
+
+This list summarizes an AI-generated reading of the policy, not the policy itself. When in doubt, flag it rather than decide.
+
 ## Git commit policy
 
 - Only commit when explicitly asked to. Don't commit automatically after making edits.
