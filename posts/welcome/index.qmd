@@ -32,5 +32,5 @@ But, let's make this journey about us. Follow along as I navigate the ever-chang
 
 Expect new posts as projects come together, rather than on a fixed schedule. Without further ado, join me on a journey where data tells stories, and together, we explore the algorithms actively shaping our future. Let's connect and delve into this exciting space!
 
-If this labor of love enriches your life, please consider supporting it with a [donation](https://www.buymeacoffee.com/niharikaba1){.external target="_blank"}. Your contributions have a real impact, enabling me to curate content that demystifies the rapidly changing world of AI, fostering innovation and creating a community. This is a passion project I pursue during my free time, and I aim to keep it free, ad-free, and alive thanks to reader patronage. If you already donate, I appreciate you more than you know.
+This is a passion project I pursue during my free time, and I aim to keep it free and ad-free.
 

@@ -13,14 +13,3 @@
 div.page-columns:has(> div.social-share) {
   display: block;
 }
-
-/* put the share icons and the Buy Me A Book button on one line - both are
-   plain divs at this point (no grid/flex conflict), safe to inline-align */
-div.page-columns:has(> div.social-share),
-#buymeacoffee-row {
-  display: inline-block;
-  vertical-align: middle;
-}
-#buymeacoffee-row {
-  margin-left: 1.25em;
-}
